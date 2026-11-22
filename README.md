@@ -35,6 +35,8 @@ User ──< Reservasi >── Kendaraan
 AreaParkir ──< SlotParkir ──< Reservasi
 ```
 
+Catatan: Area Parkir memiliki jenis kendaraan (motor atau mobil). Reservasi hanya valid jika jenis kendaraan sesuai dengan jenis area slot.
+
 ## Alur Aplikasi
 
 1. Login atau register.
@@ -84,9 +86,10 @@ Aturan utama: status slot hanya berubah mengikuti status reservasi.
 | Minggu | Progress |
 |---|---|
 | 1 | Menentukan tema dan judul, mengirim form pengumpulan judul, merancang sistem (5 entitas, relasi, 5 fitur CRUDS, alur reservasi), menentukan rencana teknis, membuat repository dan README |
-| 2 | _(diisi)_ |
+| 2 | Merancang skema database MySQL (5 entitas dan tabel refresh token), memisahkan area parkir motor dan mobil, menambahkan backend/schema.sql |
 | 3 | _(diisi)_ |
 | 4 | _(diisi)_ |
+
 
 ## Cara Menjalankan
 
