@@ -87,7 +87,7 @@ Aturan utama: status slot hanya berubah mengikuti status reservasi.
 |---|---|
 | 1 | Menentukan tema dan judul, mengirim form pengumpulan judul, merancang sistem (5 entitas, relasi, 5 fitur CRUDS, alur reservasi), menentukan rencana teknis, membuat repository dan README |
 | 2 | Merancang skema database MySQL (5 entitas dan tabel refresh token), memisahkan area parkir motor dan mobil, menambahkan backend/schema.sql |
-| 3 | _(diisi)_ |
+| 3 | Nambah model data, login dan beranda
 | 4 | _(diisi)_ |
 
 
