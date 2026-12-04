@@ -83,12 +83,9 @@ Aturan utama: status slot hanya berubah mengikuti status reservasi.
 
 ## Progress Mingguan
 
-| Minggu | Progress |
-|---|---|
-| 1 | Menentukan tema dan judul, mengirim form pengumpulan judul, merancang sistem (5 entitas, relasi, 5 fitur CRUDS, alur reservasi), menentukan rencana teknis, membuat repository dan README |
-| 2 | Merancang skema database MySQL (5 entitas dan tabel refresh token), memisahkan area parkir motor dan mobil, menambahkan backend/schema.sql |
-| 3 | Menambah model data, membuat tampilan login dan beranda.
-| 4 | _(diisi)_ |
+| 1 (15 Nov 2026) | Menentukan tema dan judul, mengirim form pengumpulan judul, merancang sistem (5 entitas, relasi, 5 fitur CRUDS, alur reservasi), menentukan rencana teknis, membuat repository dan README. Commit: 666dad2, 33d9430 |
+| 2 (22 Nov 2026) | Merancang skema database MySQL (5 entitas dan tabel refresh token), memisahkan area parkir motor dan mobil, menambahkan backend/schema.sql. Commit: 969cd60, 69380dd |
+| 3 (29 Nov 2026) | Membuat model data (Model.kt), halaman Login (LoginScreen.kt) dan Beranda (BerandaScreen.kt), menambah dependency di build.gradle.kts. Commit: 8909c09, cbd5020, bd81f85, e73f84e, 5404a91 |
 
 
 ## Cara Menjalankan
