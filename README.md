@@ -10,6 +10,8 @@
 | NIM | 20240140131 |
 | Kelas | C |
 
+Repository API: [0131_API_ParkirKu](https://github.com/DzakwanPw/0131_API_ParkirKu)
+
 ## Deskripsi
 
 ParkirKu adalah aplikasi Android berbasis Jetpack Compose dan arsitektur MVVM untuk membantu mahasiswa mereservasi slot parkir dan mencatat kendaraan di area kampus. Pengguna mendata kendaraan, melihat status slot (kosong, terisi, dipesan), membuat reservasi, serta melakukan check-in dan check-out dengan perhitungan durasi. Admin mengelola area dan slot parkir serta memantau reservasi. Aplikasi memakai autentikasi JWT dengan refresh token, role-based access (Admin dan Mahasiswa), Navigation Compose, REST API dengan database MySQL, 5 entitas data terhubung (User, Kendaraan, Area Parkir, Slot Parkir, Reservasi) dengan 5 fitur CRUDS, serta penyimpanan file lokal untuk foto kendaraan.
@@ -69,6 +71,7 @@ Aturan utama: status slot hanya berubah mengikuti status reservasi.
 
 ## Status Fitur
 
+- [x] Model data dan tampilan awal Login dan Beranda (belum terhubung ke API)
 - [ ] Login dan register (JWT + refresh token)
 - [ ] Role-based access (Admin dan Mahasiswa)
 - [ ] CRUDS Kendaraan
@@ -83,10 +86,12 @@ Aturan utama: status slot hanya berubah mengikuti status reservasi.
 
 ## Progress Mingguan
 
-| 1 (15 Nov 2026) | Menentukan tema dan judul, mengirim form pengumpulan judul, merancang sistem (5 entitas, relasi, 5 fitur CRUDS, alur reservasi), menentukan rencana teknis, membuat repository dan README. Commit: 666dad2, 33d9430 |
-| 2 (22 Nov 2026) | Merancang skema database MySQL (5 entitas dan tabel refresh token), memisahkan area parkir motor dan mobil, menambahkan backend/schema.sql. Commit: 969cd60, 69380dd |
-| 3 (29 Nov 2026) | Membuat model data (Model.kt), halaman Login (LoginScreen.kt) dan Beranda (BerandaScreen.kt), menambah dependency di build.gradle.kts. Commit: 8909c09, cbd5020, bd81f85, e73f84e, 5404a91 |
-
+| Minggu | Progress |
+|---|---|
+| 1 (15 Nov 2026) | Menentukan tema dan judul, mengirim form pengumpulan judul, merancang sistem (5 entitas, relasi, 5 fitur CRUDS, alur reservasi), menentukan rencana teknis, membuat repository dan README. Commit: `666dad2`, `33d9430` |
+| 2 (22 Nov 2026) | Merancang skema database MySQL (5 entitas dan tabel refresh token), memisahkan area parkir motor dan mobil, menambahkan backend/schema.sql. Commit: `969cd60`, `69380dd` |
+| 3 (29 Nov - 5 Des 2026) | Membuat model data (Model.kt), halaman Login (LoginScreen.kt) dan Beranda (BerandaScreen.kt), menambah dependency di build.gradle.kts, memperbaiki rencana proyek. Commit: `8909c09`, `cbd5020`, `bd81f85`, `e73f84e`, `5404a91`, `ab16863` |
+| 4 (6 - 12 Des 2026) | _(diisi setelah ada commit)_ |
 
 ## Cara Menjalankan
 
